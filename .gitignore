@@ -1,0 +1,86 @@
+##################################
+# Python / Virtual Environments
+##################################
+.venv/
+venv/
+env/
+ENV/
+__pycache__/
+*.py[cod]
+*$py.class
+
+##################################
+# Django
+##################################
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+media/
+staticfiles/
+
+##################################
+# Django Migrations (optional)
+##################################
+# Ignore migrations except __init__.py
+**/migrations/*
+!**/migrations/__init__.py
+
+##################################
+# PyCharm / IntelliJ
+##################################
+.idea/
+*.iml
+
+##################################
+# OS Files
+##################################
+.DS_Store
+Thumbs.db
+
+##################################
+# Environment variables
+##################################
+.env
+.env.*
+!.env.example
+
+##################################
+# Firebase / Google Cloud
+##################################
+# Service account JSON keys
+*firebase*.json
+*service-account*.json
+*service_account*.json
+google-credentials.json
+
+# Firebase local cache
+.firebase/
+.firebaserc
+
+##################################
+# Build / Distribution
+##################################
+build/
+dist/
+*.egg-info/
+
+##################################
+# Test / Coverage
+##################################
+.coverage
+htmlcov/
+.pytest_cache/
+.tox/
+
+##################################
+# Logs & Runtime
+##################################
+*.pid
+*.sock
+
+##################################
+# IDE / Editor Swap Files
+##################################
+*.swp
+*.swo
